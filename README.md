@@ -45,9 +45,9 @@ Three members. Three areas of focus. One shared objective.
 
 | Member | Role | Responsibilities |
 |:---:|---|---|
-| **N** | 📊 Quant Researcher | Statistical analysis, strategy rules, performance evaluation |
-| **K** | 💻 Developer | Code architecture, backtesting engine, future broker API integration |
-| **S** | 📈 Data & Analysis | Data collection, cleaning, visualizations, documentation |
+| **Naitik** | 📊 Quant Researcher | Statistical analysis, strategy rules, performance evaluation |
+| **Kanishk** | 💻 Developer | Code architecture, backtesting engine, future broker API integration |
+| **Sonu** | 📈 Data & Analysis | Data collection, cleaning, visualizations, documentation |
 
 We work independently on our respective areas while collaborating on research, implementation, and strategy evaluation.
 
